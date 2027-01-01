@@ -1,0 +1,15 @@
+{
+  "id": "KAGGLE_USERNAME/insurance-claims-glm-pricing",
+  "title": "French MTPL GLM Pricing: Frequency, Severity, Tweedie",
+  "code_file": "../notebooks/analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "karansarpal/fremtpl2-french-motor-tpl-insurance-claims"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
