@@ -1,0 +1,196 @@
+{
+  "audit": {
+    "n_policies_raw": 678013,
+    "n_claim_rows_raw": 26639,
+    "n_unmatched_sev_rows": 195,
+    "unmatched_sev_amount": 788714.1800000002,
+    "n_policies": 678013,
+    "total_exposure_raw": 358499.4454629838,
+    "total_exposure": 358360.1054629838,
+    "n_exposure_capped": 1224,
+    "total_claims_raw": 36102,
+    "total_claims": 36056,
+    "n_claimnb_capped": 9,
+    "claim_frequency": 0.1006138781922095,
+    "pct_policies_with_claim": 0.05023502499214617,
+    "n_policies_missing_amount": 9116,
+    "n_claims_with_amount": 26444,
+    "mean_capped_severity": 1864.4000926486158,
+    "total_claim_amount": 59909216.5,
+    "total_claim_amount_capped": 49302196.05,
+    "n_large_claims": 41,
+    "large_claim_amount": 14707020.45,
+    "large_claim_share": 0.2454884458387133,
+    "excess_amount": 10607020.45,
+    "observed_pure_premium": 167.1760209541188,
+    "capped_pure_premium": 137.57724506276713,
+    "excess_loading_per_exposure": 29.59877589135165
+  },
+  "split": {
+    "n_train": 542410,
+    "n_test": 135603,
+    "train_mean_capped_severity": 1859.5278463940945
+  },
+  "frequency_fit": {
+    "nobs": 542410,
+    "df_resid": 542350.0,
+    "aic": 225573.04707922862,
+    "deviance": 170007.06051904167,
+    "pearson_chi2": 1246987.9936383155,
+    "pearson_dispersion": 2.299231112083185,
+    "cameron_trivedi": {
+      "alpha_hat": 0.24796268580694902,
+      "alpha_se": 0.009841462438104425,
+      "alpha_pvalue": 5.376456179624717e-140
+    },
+    "nb_alpha": 0.7982584523850822,
+    "nb_aic": 225115.0413775816,
+    "nb_converged": true,
+    "poisson_aic": 225573.04707922862,
+    "base_annual_frequency": 0.10929078834984245
+  },
+  "severity_fit": {
+    "nobs": 19945,
+    "aic": 370093.3546224256,
+    "pearson_dispersion": 7.571466929509107,
+    "base_severity": 1755.5653266225572
+  },
+  "tweedie_fit": {
+    "nobs": 542410,
+    "aic": 888417.5037936209,
+    "power": 1.5,
+    "base_pure_premium": 177.19716901847033
+  },
+  "metrics": {
+    "frequency": {
+      "intercept_poisson_deviance": 0.3293952656959494,
+      "glm_poisson_deviance": 0.3136249140981627,
+      "nb_poisson_deviance": 0.3136899865578912,
+      "gbm_poisson_deviance": 0.3015519675137757,
+      "gbm_frequency_balance": 0.9999137666628205,
+      "glm_mean_claim": 0.053228256880133946,
+      "observed_mean_claim": 0.053280532141619284
+    },
+    "severity": {
+      "n_test_policies": 4999,
+      "gamma_deviance": 1.326412665634849,
+      "gbm_gamma_deviance": 1.3370987071143252,
+      "gbm_severity_balance": 1.1717467771065984,
+      "gbm_frequency_balance": 0.9999137666628205,
+      "gbm_tweedie_balance": 1.139887591181911,
+      "observed_mean": 1883.7826807228919,
+      "glm_mean": 1859.2879873498005
+    },
+    "pure_premium": [
+      {
+        "model": "Intercept only",
+        "tweedie_deviance": 88.23492707794114,
+        "mae": 354.6308331723619,
+        "gini": -0.022976552442481424,
+        "mean_predicted": 187.12869984464325,
+        "mean_observed": 189.76950971028083
+      },
+      {
+        "model": "GLM frequency-severity",
+        "tweedie_deviance": 83.83059053196988,
+        "mae": 349.80266910605354,
+        "gini": 0.3058014660097632,
+        "mean_predicted": 188.3747102773352,
+        "mean_observed": 189.76950971028083
+      },
+      {
+        "model": "Tweedie GLM",
+        "tweedie_deviance": 83.71148477804941,
+        "mae": 350.04638874771996,
+        "gini": 0.3122806937111682,
+        "mean_predicted": 188.98353771027314,
+        "mean_observed": 189.76950971028083
+      },
+      {
+        "model": "Gradient boosting",
+        "tweedie_deviance": 81.76020597278294,
+        "mae": 341.62548015080597,
+        "gini": 0.3511347367892761,
+        "mean_predicted": 186.46426814717478,
+        "mean_observed": 189.76950971028083
+      },
+      {
+        "model": "Tweedie GBM",
+        "tweedie_deviance": 81.91310663617377,
+        "mae": 343.2613649538705,
+        "gini": 0.35371128054127976,
+        "mean_predicted": 187.58175356971228,
+        "mean_observed": 189.76950971028083
+      }
+    ]
+  },
+  "key_relativities": {
+    "young_18_20": {
+      "relativity": 1.1729340675920878,
+      "ci_low": 1.0156790844148087,
+      "ci_high": 1.3545364357983047
+    },
+    "age_66_plus": {
+      "relativity": 0.9787346500931249,
+      "ci_low": 0.9188528279323772,
+      "ci_high": 1.0425189825539827
+    },
+    "bonus_101_plus": {
+      "relativity": 5.647334279335813,
+      "ci_low": 5.111350099492145,
+      "ci_high": 6.239522600052404
+    },
+    "area_f": {
+      "relativity": 1.1396876205058366,
+      "ci_low": 0.9485189157007434,
+      "ci_high": 1.3693853130748248
+    },
+    "veh_age_0": {
+      "relativity": 3.0806611123317933,
+      "ci_low": 2.891923276240154,
+      "ci_high": 3.2817166924885064
+    }
+  },
+  "comparison": [
+    {
+      "model": "Intercept only",
+      "tweedie_deviance": 88.23492707794114,
+      "mae": 354.6308331723619,
+      "gini": -0.022976552442481424,
+      "mean_predicted": 187.12869984464325,
+      "mean_observed": 189.76950971028083
+    },
+    {
+      "model": "GLM frequency-severity",
+      "tweedie_deviance": 83.83059053196988,
+      "mae": 349.80266910605354,
+      "gini": 0.3058014660097632,
+      "mean_predicted": 188.3747102773352,
+      "mean_observed": 189.76950971028083
+    },
+    {
+      "model": "Tweedie GLM",
+      "tweedie_deviance": 83.71148477804941,
+      "mae": 350.04638874771996,
+      "gini": 0.3122806937111682,
+      "mean_predicted": 188.98353771027314,
+      "mean_observed": 189.76950971028083
+    },
+    {
+      "model": "Gradient boosting",
+      "tweedie_deviance": 81.76020597278294,
+      "mae": 341.62548015080597,
+      "gini": 0.3511347367892761,
+      "mean_predicted": 186.46426814717478,
+      "mean_observed": 189.76950971028083
+    },
+    {
+      "model": "Tweedie GBM",
+      "tweedie_deviance": 81.91310663617377,
+      "mae": 343.2613649538705,
+      "gini": 0.35371128054127976,
+      "mean_predicted": 187.58175356971228,
+      "mean_observed": 189.76950971028083
+    }
+  ]
+}
